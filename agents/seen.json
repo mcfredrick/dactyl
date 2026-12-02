@@ -1,66 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.linkedin.com/jobs/view/senior-machine-learning-scientist-climate-hydrology-at-flagship-pioneering-4422205683",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://www.workatastartup.com/jobs/50341",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/sr-software-engineer-engineering-applications-at-rivian-4472356825",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://www.workatastartup.com/jobs/86166",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://jobs.ashbyhq.com/base-power/e0c632cd-2375-4e0f-8a9f-11dbb820e885",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/staff-systems-engineer-energy-management-at-rivian-and-volkswagen-group-technologies-4472859590",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://wellfound.com/jobs/4627308-founding-engineer-backend-ml-systems",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://jobs.lever.co/gridware/ffe216c9-1fb4-4e35-87a6-af89ab08c28c",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://wellfound.com/jobs/4617974-staff-full-stack-engineer",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://www.terra.do/climate-jobs/job-board/Full-Stack-Software-Engineer-Curated-8284836/",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/principal-data-scientist-at-vertage-4472311663",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://www.terra.do/climate-jobs/job-board/Full-stack-Engineer--Climate-tech-startup--alteam-8292835/",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://wellfound.com/jobs/4610022-founding-engineer-ml-backend",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://wellfound.com/jobs/4634402-staff-backend-engineer",
-      "date": "2026-10-02"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/full-stack-software-engineer-at-relae-4474546251",
-      "date": "2026-10-02"
-    },
-    {
       "url": "https://wellfound.com/jobs/4634297-founding-computer-vision-engineer-teach-ai-to-see-ocean-plastic",
       "date": "2026-10-05"
     },
@@ -2375,6 +2315,46 @@
     {
       "url": "https://jobs.ashbyhq.com/Ostrom/0e1820f2-157a-41d4-a168-131f0388e088/application",
       "date": "2026-11-30"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50722965",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://builtin.com/job/senior-software-engineer-applied-ai/12614173",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-mlops-at-linevision-4496670826",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-orenda-4478486502",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://job-boards.greenhouse.io/energyhub/jobs/8877373002?gh_src=remote-work.app",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://jobera.com/job/antora-senior-staff-software-engineer-full-stack-software-products-a9ccf2f1/",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://wellfound.com/jobs/4634402-staff-backend-engineer",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://wellfound.com/jobs/4656849-senior-product-engineer-ai-full-stack",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.terra.do/climate-jobs/job-board/Software-Engineer--Solar---Storage-Cloud-Integration-King-Energy-8291202/",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/software-engineer-backend-base-power-platform-at-base-power-company-4488843144",
+      "date": "2026-12-02"
     }
   ]
 }
