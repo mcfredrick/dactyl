@@ -1,298 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://wellfound.com/jobs/4379309-senior-software-engineer-platform-clone",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/staff-machine-learning-engineer-wildfire-at-overstory-4477318306",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.terra.do/climate-jobs/job-board/Computational-Scientist---AI-ML-Engineer-for-Climate-Science-The-University-Of-Chicago-8410990/",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/staff-mlops-engineer-at-aidash-4480316267",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/founding-engineer-vindexa-at-ai-fund-4390423323",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/founding-engineer-ai-native-at-ai-fund-4397203803",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/staff-forward-deployed-engineer-at-form-energy-4449983377",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/forward-deployed-engineer-at-faros-4416007000",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://jobs.ashbyhq.com/careers.azx.io/b4e7d679-e263-4e92-b6f1-fbb299755947",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://jobs.ashbyhq.com/tessera-labs/5fd4b128-180a-4ef0-988e-90139766323e",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/ai-engineer-at-powerline-4439393892",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/ai-engineer-at-paces-4415143876",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://jobs.ashbyhq.com/forgd-ai/87814487-e6a5-4e15-b6fa-b8490e80cd55",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/energy-storage-sales-engineer-%E2%80%93-ai-data-centers-fulltime-and-permanent-remote-in-seattle-wa-at-comrise-4469068919",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.workatastartup.com/jobs/75750",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://jobs.ashbyhq.com/deepgram/2fc57802-1d2d-4796-aaea-e00586dc6792",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://jobs.lever.co/aircall/ced85f57-e8da-4788-b839-a7fcba9ec7f1",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://wellfound.com/jobs/4146066-2-databricks-data-engineer",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://jobs.lever.co/Zanskar/f8a32774-d4d1-41b8-b12f-17c2a20dcb3c",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/senior-energy-solutions-development-engineer-at-honeywell-technologies-4473506380",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "http://job-boards.greenhouse.io/openenergytransition/jobs/4769628101",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/senior-data-scientist-at-trane-technologies-4478828665",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/sr-software-engineer-fullstack-at-voltagrid-4467840572",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://wellfound.com/jobs/4538851-senior-data-scientist",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.workatastartup.com/jobs/73305",
-      "date": "2026-10-20"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/senior-manager-machine-learning-at-gridware-4435900378",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/head-of-engineering-ai-platform-at-aidash-4480174945",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/sr-software-engineer-ai-lab-ag-trading-north-america-at-cargill-4449219155",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://www.terra.do/climate-jobs/job-board/remote-remote-sensing-scientist-geospatial-software-engineer-naturebased-solutions-nbs-8405996/",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://wellfound.com/jobs/4126138-senior-software-engineer",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/senior-presales-engineer-at-pylontech-4480484056",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/presales-solution-engineer-it-ot-integration-renewable-energy-saas-at-3e-4481729324",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://job-boards.greenhouse.io/antora/jobs/6145671004",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/sr-solutions-engineer-at-r-zero-4413471798",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/senior-data-scientist-%E2%80%93-load-renewable-generation-forecasting-at-brillfy-technology-inc-4481121044",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://wellfound.com/jobs/4869809-staff-forward-deployed-engineer-applied-ai-remote",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-at-powerline-4442404900",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://wellfound.com/jobs/4855247-software-engineer-ai-product-platform",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-at-thistle-4481504160",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/sr-software-engineer-at-cargill-4477772380",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/senior-full-stack-software-engineer-at-electric-hydrogen-4448900009",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://wellfound.com/jobs/4602374-solutions-engagement-manager-ai-ml",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://www.workatastartup.com/jobs/72072",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/mdm-software-engineer-iii-at-ahold-delhaize-usa-4478053174",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-backend-at-grubhub-4481218353",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://www.workatastartup.com/jobs/84339",
-      "date": "2026-10-21"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/senior-solution-architect-at-cognite-4346005603",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/senior-ai-mlops-devops-cloud-architect-at-ge-vernova-4470636766",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/sr-ml-ops-engineer-at-expand-energy-4400462035",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/solution-architect-data-at-santee-cooper-4479975601",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/principal-engineer-bess-at-nextera-energy-resources-4420144150",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/principal-engineer-bess-at-nextera-energy-resources-4448448631",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://job-boards.greenhouse.io/antora/jobs/6145431004",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/sr-software-engineer-engineering-applications-at-rivian-4472377019",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://job-boards.greenhouse.io/energyhub/jobs/8696115002",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-at-enersys-4481183116",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/software-development-engineer-%E2%80%93-full-stack-at-gotion-inc-4440864529",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://jobs.ashbyhq.com/rula/5e096733-d677-41f2-ab52-1d215352fe46",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/principal-software-engineer-platform-at-nrg-energy-4476039521",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://jobs.ashbyhq.com/neuverge-tron/136b893c-cf3f-495a-a776-a9db6331e973",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://jobs.pvcase.com/o/software-engineer-net-5",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://apply.workable.com/irth-solutions/jobs/view/9F0B1E7B54.md",
-      "date": "2026-10-22"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/machine-learning-engineer-at-focused-energy-4468146828",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://wellfound.com/jobs/4881113-full-stack-engineer-clone",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/machine-learning-scientist-at-goodpower-4478110322",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://jobs.lever.co/jobgether/992dfcd4-d56c-4a4b-a424-752eaa0ecbf3",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://wellfound.com/jobs/4617952-software-engineer-applied-ai-ml",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://www.terra.do/climate-jobs/job-board/platform-engineer-8358087/",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/principal-battery-systems-engineer-at-on-energy-4481688597",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://jobs.lever.co/octoenergy/e2a5dba5-53ec-4623-8b25-85efcfed3d19",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/senior-sales-engineer-at-mainspring-energy-4386261755",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/field-application-engineer-microgrid-bess-distributed-energy-resource-data-center-at-powersecure-inc-4448061239",
-      "date": "2026-10-23"
-    },
-    {
-      "url": "https://www.linkedin.com/jobs/view/senior-sales-engineer-at-lg-energy-solution-4428074160",
-      "date": "2026-10-23"
-    },
-    {
       "url": "https://www.linkedin.com/jobs/view/machine-learning-infrastructure-engineer-at-windborne-systems-4441935347",
       "date": "2026-10-26"
     },
@@ -2207,6 +1915,138 @@
     {
       "url": "https://jobs.gem.com/piqenergy/am9icG9zdDoBodNeuDpKld2XY88i1h9G",
       "date": "2026-12-18"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/glacis-ai/467dfd7e-e4ab-4de6-9bce-30fdd7b71cfc/application",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/sr-ai-infrastructure-platform-engineer-at-rivian-4501432483",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/senior-ml-engineer-energy-utilities-at-azx-4472346778",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/sr-ai-infrastructure-platform-engineer-at-rivian-4501441085",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://jobs.lever.co/gridware/ba70fc05-1fcc-4b95-9901-749c376eecbc",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/ai-engineer-at-powerline-4439393892",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://jobs.lever.co/kpler/10105b9b-ed9c-4ebe-8f3b-76b18edeccb8?lever-source=Neural+Roles",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/GravityClimate/fc08d3f1-8c8c-4694-adb1-695050d39836/application",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/consultant-ai-solutions-architecture-1898-co-kansas-city-at-1898-co-4311530801",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/ai-solutions-architect-at-ge-vernova-4504097148",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/consultant-ai-solutions-architecture-1898-co-kansas-city-at-burns-mcdonnell-4310977677",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/overstory/968e336f-de7d-4262-8f77-34ce3d9f15b5?gh_src=Moxxie+job+board",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/head-of-us-applied-engineering-at-habitat-energy-4503603857",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://wellfound.com/jobs/4379309-senior-software-engineer-platform-clone",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/senior-staff-product-engineer-at-radar-4290145549",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://apply.workable.com/accurant/j/5B51107529/",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/neural-earth/61cdc853-2b8f-4d15-83fe-6f6cdc3c9256",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://jobs.lever.co/jobgether/9744a3c7-5562-464c-ba61-86776ba048ce",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/principal-software-engineer-platform-at-nrg-energy-4476039521",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/senior-staff-product-engineer-embodied-ai-at-niantic-spatial-inc-4503407854",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/Enode/83a3de6b-5f7c-4bcd-a374-ed55025af38d",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://apply.workable.com/gridium/j/A7C69EC778/",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/careers.azx.io/b4e7d679-e263-4e92-b6f1-fbb299755947/",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/senior-solution-architect-at-cognite-4346005603",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://jobs.lever.co/gridware/ffe216c9-1fb4-4e35-87a6-af89ab08c28c?gh_src=Convective+Capital+job+board",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/senior-full-stack-engineer-at-cnh-4501731792",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/software-platform-engineer-ii-at-meter-group-4475035170",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/sr-data-scientist-forecasting-at-nextera-energy-resources-4499147041",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://apply.workable.com/j/4262A31F3E",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/software-engineer-fully-remote-at-axiom-cloud-4431798836",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/software-engineer-at-agco-corporation-4477921654",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/full-stack-software-engineer-at-agco-corporation-4500518384",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.workatastartup.com/jobs/129803",
+      "date": "2026-12-22"
     }
   ]
 }
