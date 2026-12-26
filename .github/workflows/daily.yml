@@ -3,6 +3,10 @@ name: Daily Pivot Digest
 on:
   schedule:
     - cron: '0 9 * * 1-5'  # 09:00 UTC weekdays only
+    # Retries: free models are often busy. The guard below skips the run
+    # when today's post already exists, so these only matter after a failure.
+    - cron: '0 14 * * 1-5'
+    - cron: '0 19 * * 1-5'
   workflow_dispatch:
     inputs:
       skip_research:
